@@ -41,3 +41,9 @@ document.querySelectorAll('.program-diagram').forEach(figure => {
  button.addEventListener('click', () => setPaused(!figure.classList.contains('is-paused')));
  reducedMotion.addEventListener('change', event => setPaused(event.matches));
 });
+
+// Reveal the inline notice when its same-page link is followed.
+document.querySelectorAll('a[href="#privacy"]').forEach(link => link.addEventListener('click', () => {
+ const notice = document.querySelector('#privacy details');
+ if (notice) notice.open = true;
+}));
