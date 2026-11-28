@@ -25,3 +25,5 @@
 
 /* Primary navigation opens complete, independent pages. */
 .header nav a[aria-current="page"]{color:var(--green,#26734d);text-decoration:underline;text-underline-offset:7px}.page-intro h1,.enrollment-guide h1{font-family:Maru,serif;font-size:clamp(32px,4vw,54px);line-height:1.35;letter-spacing:-.04em;margin:0 0 24px}
+
+.workshop-status{padding-top:12px;padding-bottom:100px;max-width:1180px}.workshop-status h2{font-size:clamp(28px,3vw,40px);margin:20px 0}.workshop-status>p:not(.tag){max-width:720px;margin:20px 0;color:var(--muted)}.workshop-status .text-link{display:inline-block;margin-top:12px}

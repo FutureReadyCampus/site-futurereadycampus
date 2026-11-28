@@ -6,7 +6,7 @@ function resolveLegacyHomeLink() {
   experience: './about.html', cases: './about.html#shared-teaching',
   'shared-teaching': './about.html#shared-teaching',
   jungmin: './about.html#jungmin', gichan: './about.html#gichan',
-  automation: './programs.html#automation'
+  automation: './programs.html', coding: './programs.html', data: './programs.html'
  };
  const target = destinations[location.hash.slice(1)];
  if (target) location.replace(target);
