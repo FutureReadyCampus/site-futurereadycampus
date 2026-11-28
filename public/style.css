@@ -5,3 +5,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 .career-group ul.career-details{list-style:disc;padding-left:1.3em;margin:12px 0 0;color:var(--muted);font-size:15px;line-height:1.8}.career-group .career-details li{margin:5px 0}.career-details li::marker{color:var(--green)}
+
+.portrait.gichan{background:#e1e5ef;align-items:flex-end}.portrait.gichan img,.profile .portrait.gichan img{width:auto;height:100%;max-width:100%;object-fit:contain;object-position:center bottom;margin:0;mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
