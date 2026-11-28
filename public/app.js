@@ -1,3 +1,19 @@
+// Preserve links shared before the site was split into top-level pages.
+function resolveLegacyHomeLink() {
+ if (!location.pathname.endsWith('/') && !location.pathname.endsWith('/index.html')) return;
+ const destinations = {
+  programs: './programs.html', guide: './guide.html', about: './about.html',
+  experience: './about.html', cases: './about.html#shared-teaching',
+  'shared-teaching': './about.html#shared-teaching',
+  jungmin: './about.html#jungmin', gichan: './about.html#gichan',
+  automation: './programs.html#automation'
+ };
+ const target = destinations[location.hash.slice(1)];
+ if (target) location.replace(target);
+}
+resolveLegacyHomeLink();
+window.addEventListener('hashchange', resolveLegacyHomeLink);
+
 const $=s=>document.querySelector(s);
 if($('#year')) $('#year').textContent=new Date().getFullYear();
 const emailMode=window.FRC_CONFIG?.inquiryMode!=='server';
