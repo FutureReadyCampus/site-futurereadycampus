@@ -63,3 +63,38 @@ document.querySelectorAll('a[href="#privacy"]').forEach(link => link.addEventLis
  const notice = document.querySelector('#privacy details');
  if (notice) notice.open = true;
 }));
+
+// Load only the viewport-appropriate film; respect reduced motion and explicit pause.
+const heroVideo = document.querySelector('#hero-motion');
+if (heroVideo) {
+ const toggle = document.querySelector('.hero-motion-toggle');
+ toggle.hidden = false;
+ const mobileFilm = matchMedia('(max-width: 650px)');
+ let wanted = !reducedMotion.matches, visible = false;
+ const updateButton = () => {
+  toggle.textContent = heroVideo.paused ? '영상 재생' : '영상 일시정지';
+  toggle.setAttribute('aria-label', heroVideo.paused ? '소개 영상 재생' : '소개 영상 일시정지');
+ };
+ function selectFilm() {
+  heroVideo.pause();
+  heroVideo.removeAttribute('src');
+  heroVideo.poster = mobileFilm.matches ? heroVideo.dataset.mobilePoster : heroVideo.dataset.desktopPoster;
+  heroVideo.load();
+  reconcile();
+ }
+ function reconcile() {
+  if (!wanted || !visible || document.hidden) { heroVideo.pause(); updateButton(); return; }
+  if (!heroVideo.getAttribute('src')) heroVideo.src = mobileFilm.matches ? heroVideo.dataset.mobileSrc : heroVideo.dataset.desktopSrc;
+  heroVideo.muted = true;
+  heroVideo.play().catch(updateButton);
+ }
+ toggle.addEventListener('click', () => { wanted = heroVideo.paused; reconcile(); });
+ heroVideo.addEventListener('play', updateButton);
+ heroVideo.addEventListener('pause', updateButton);
+ heroVideo.addEventListener('error', () => { wanted = false; updateButton(); });
+ reducedMotion.addEventListener('change', e => { wanted = !e.matches; reconcile(); });
+ mobileFilm.addEventListener('change', selectFilm);
+ document.addEventListener('visibilitychange', reconcile);
+ selectFilm();
+ new IntersectionObserver(entries => { visible = entries[0].isIntersecting; reconcile(); }, {threshold: 0.15}).observe(heroVideo);
+}

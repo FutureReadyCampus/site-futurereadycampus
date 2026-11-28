@@ -1,0 +1,11 @@
+{
+  "desktop": {"file":"desktop.mp4","width":1920,"height":1080,"duration":20.0,"frameRate":30,"frames":600,"bytes":3516852,"fullDecodeExitCode":0,"firstLastFrameSSIM":0.996029},
+  "mobile": {"file":"mobile.mp4","width":1080,"height":1350,"duration":20.0,"frameRate":30,"frames":600,"bytes":3091627,"fullDecodeExitCode":0,"firstLastFrameSSIM":0.995948},
+  "visualReviewedSeconds":[0,2,6,10,15,19.6,19.9667],
+  "endingFullyReadableSeconds":[13,19.2],
+  "loopCrossfadeSeconds":[19.2,20],
+  "original15SecondCPreserved":true,
+  "mobileIsDedicatedComposition":true,
+  "renderersAndEncodersExited":true,
+  "browserClosed":true
+}
