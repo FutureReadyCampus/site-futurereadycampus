@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "futurereadycampus",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {"directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"]},
+  "vars": {"INQUIRIES_ENABLED": "false", "ALLOWED_ORIGIN": "https://futurereadycampus.com", "FROM_EMAIL": "Future Ready Campus <inquiries@futurereadycampus.com>"},
+  "triggers": {"crons": ["*/5 * * * *"]},
+  "observability": {"enabled": true}
+}

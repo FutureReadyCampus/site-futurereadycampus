@@ -1,0 +1,65 @@
+{
+  "reviewedAt": "2026-11-28",
+  "cases": [
+    {
+      "id": "C01",
+      "organization": "에듀윌",
+      "date": "2026년 · 16차시",
+      "title": "n8n 실무 AI Agent·업무 자동화",
+      "description": "기획·영업·인사 업무 에이전트를 만들고, 자신의 결과물을 공개 포트폴리오로 완성하는 실습 과정입니다.",
+      "role": "홍정민 강의 · 이기찬 교안·커리큘럼 제작 참여",
+      "url": "https://aiclass.eduwill.net/ProductAuto/Index?masterSeq=NTQ3ODU%3D",
+      "linkLabel": "공식 강좌 확인",
+      "sources": [
+        "S02",
+        "S05",
+        "S09"
+      ]
+    },
+    {
+      "id": "C02",
+      "organization": "SKT ALEPH",
+      "date": "2026년 · 진행",
+      "title": "AI Agent·네트워크·보안 실무 교육",
+      "description": "Python과 AI 자동화에서 출발해 네트워크·보안 업무를 다루고, 문제 해결형 캡스톤 프로젝트를 구현하도록 지도합니다.",
+      "role": "홍정민·이기찬 강의 · 코리아IT아카데미 운영 과정",
+      "url": "https://news.sktelecom.com/226861",
+      "linkLabel": "SKT 공식 과정 소개",
+      "sources": [
+        "S05",
+        "S07",
+        "S09"
+      ]
+    },
+    {
+      "id": "C03",
+      "organization": "B.D.A.I",
+      "date": "2026년 · 진행",
+      "title": "금융 데이터·추천시스템 실무 교육",
+      "description": "추천 모델을 직접 비교·평가하고, 일괄 실행 파이프라인과 API·대시보드로 연결하는 10주 실습 과정입니다.",
+      "role": "홍정민 강의",
+      "url": "https://bdai.co.kr/regular/instructors/",
+      "linkLabel": "공식 강사 소개",
+      "sources": [
+        "S03",
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "id": "C04",
+      "organization": "서울 중구",
+      "date": "2026년 · 6주 과정",
+      "title": "청년 바이브코딩 웹 서비스 제작",
+      "description": "개발 비전공자가 자신의 아이디어를 웹 서비스로 구현하고, 다른 사람이 접속할 수 있는 주소로 배포하는 과정입니다.",
+      "role": "홍정민 주강사 · 이기찬 보조강사",
+      "url": "https://jungmin.futurereadycampus.com/",
+      "linkLabel": "교육 포트폴리오",
+      "sources": [
+        "S05",
+        "S09",
+        "S10"
+      ]
+    }
+  ]
+}

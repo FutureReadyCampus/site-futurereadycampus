@@ -1,0 +1,17 @@
+{
+  "name": "futurereadycampus",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test",
+    "check": "node scripts/check.mjs",
+    "deploy": "wrangler deploy",
+    "build": "node scripts/render.mjs",
+    "build:pages": "node scripts/render.mjs && node scripts/build-pages.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
