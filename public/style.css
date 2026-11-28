@@ -7,3 +7,5 @@
 .career-group ul.career-details{list-style:disc;padding-left:1.3em;margin:12px 0 0;color:var(--muted);font-size:15px;line-height:1.8}.career-group .career-details li{margin:5px 0}.career-details li::marker{color:var(--green)}
 
 .portrait.gichan{background:#e1e5ef;align-items:flex-end}.portrait.gichan img,.profile .portrait.gichan img{width:auto;height:100%;max-width:100%;object-fit:contain;object-position:center bottom;margin:0;mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent)}
+
+.credential-list{row-gap:32px}.career-logos{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:0 0 12px}.career-logos .career-logo{width:120px;height:44px;object-fit:contain;object-position:left center}.career-logos .dark-logo{background:#2b211a;padding:8px;border-radius:3px}.career-logos .career-logo+img{max-width:90px;height:34px}
