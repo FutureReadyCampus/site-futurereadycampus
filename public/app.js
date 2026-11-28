@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-$('#year').textContent=new Date().getFullYear();
+if($('#year')) $('#year').textContent=new Date().getFullYear();
 const emailMode=window.FRC_CONFIG?.inquiryMode!=='server';
 let challengeToken='',widget,requestKey=crypto.randomUUID();
 function composeEmail(values){
@@ -17,7 +17,7 @@ async function setupForm(){
  script.onerror=()=>{$('#form-availability').textContent='접수 보안 확인을 불러오지 못했습니다. 이메일로 문의해 주세요.'};document.head.append(script);
  }catch{$('#form-availability').textContent='온라인 상담 폼을 준비하고 있습니다. 이메일 문의를 이용해 주세요.';}
 }
-$('#inquiry-form').addEventListener('submit',async e=>{
+$('#inquiry-form')?.addEventListener('submit',async e=>{
  e.preventDefault();const form=e.currentTarget;const result=$('#form-result');const values=Object.fromEntries(new FormData(form));values.consent=form.elements.consent.checked;
  if(emailMode){composeEmail(values);return;}
  if(!challengeToken){result.textContent='보안 확인을 완료해 주세요.';return;}values.token=challengeToken;
@@ -25,4 +25,4 @@ $('#inquiry-form').addEventListener('submit',async e=>{
  try{const r=await fetch('/api/inquiries',{method:'POST',headers:{'Content-Type':'application/json','Idempotency-Key':requestKey},body:JSON.stringify(values)});const data=await r.json();if(!r.ok)throw Error(data.error||'접수하지 못했습니다. 잠시 후 다시 시도하거나 이메일로 문의해 주세요.');result.textContent=`상담 신청을 접수했습니다. 접수 번호: ${data.id.slice(0,8)}. 보내주신 내용은 공동창업자가 함께 확인합니다.`;form.reset();requestKey=crypto.randomUUID();result.focus();}
  catch(error){result.textContent=error.message;result.focus();}
  finally{submit.disabled=false;submit.textContent='상담 신청 보내기';challengeToken='';if(window.turnstile&&widget!==undefined)window.turnstile.reset(widget);}
-});setupForm();
+});if($('#inquiry-form')) setupForm();
