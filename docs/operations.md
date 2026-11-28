@@ -30,7 +30,7 @@ npx wrangler deploy
 실제 공개 URL에서 GET /api/config, 모바일 레이아웃과 링크, 두 사람 수신 여부를 확인한다. 개인정보 또는 비밀값이 public/에 포함되지 않는지 검사한다.
 
 ## 월별 검토
-GitHub Actions는 매월 1일 09:17 KST에 공개 출처를 수집해 research/reviews/와 검토 Issue를 만든다. 이는 초안 수집이며 공개 catalog를 변경하지 않는다.
+예약 설정의 목표는 매월 1일 09:17 KST에 공개 출처를 수집해 research/reviews/와 검토 Issue를 만드는 것이다. 2026-11-28 검증 결과 로컬 설정 파일은 있지만 원격 비공개 저장소에 등록된 워크플로는 0개이며 현재 계정 권한은 READ다. 따라서 현재 예약 수집은 운영 중이 아니다. 쓰기 권한이 있는 관리자가 워크플로를 등록하고 수동 실행·예약 실행 결과를 확인해야 한다. 수집이 활성화되더라도 이는 초안 수집이며 공개 catalog를 자동 변경하지 않는다.
 현재 내부 Studio 원본은 로컬에서 다음 명령으로 수집한다:
 비공개 branding 저장소에서:
 python3 discussion/wiki/frc-site/scripts/collect_sources.py --workspace /Users/hong/workspaces/org_physical-spark
