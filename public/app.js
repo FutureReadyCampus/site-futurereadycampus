@@ -26,3 +26,18 @@ $('#inquiry-form')?.addEventListener('submit',async e=>{
  catch(error){result.textContent=error.message;result.focus();}
  finally{submit.disabled=false;submit.textContent='상담 신청 보내기';challengeToken='';if(window.turnstile&&widget!==undefined)window.turnstile.reset(widget);}
 });if($('#inquiry-form')) setupForm();
+
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('.program-diagram').forEach(figure => {
+ const svg = figure.querySelector('svg');
+ const button = figure.querySelector('.motion-toggle');
+ function setPaused(paused) {
+  figure.classList.toggle('is-paused', paused);
+  if (paused) svg.pauseAnimations(); else svg.unpauseAnimations();
+  button.setAttribute('aria-pressed', String(paused));
+  button.textContent = paused ? '움직임 재생' : '움직임 일시정지';
+ }
+ setPaused(reducedMotion.matches);
+ button.addEventListener('click', () => setPaused(!figure.classList.contains('is-paused')));
+ reducedMotion.addEventListener('change', event => setPaused(event.matches));
+});
