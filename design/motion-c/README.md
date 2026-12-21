@@ -22,7 +22,9 @@ Exact approved wording (line wrapping changes by aspect ratio):
 >
 > 호기심이 배움으로, 만드는 재미가 자신감으로 이어지는 AI 교육을 지향합니다.
 >
-> FRC 퓨쳐레디캠퍼스
+> Future Ready Campus
+>
+> 퓨쳐레디캠퍼스
 
 ## Mobile composition
 
