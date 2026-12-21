@@ -10,7 +10,7 @@ The approved C concept is extended from 15 to 20 seconds. Published videos and p
 - `preview.html`: editable deterministic HTML/CSS motion source.
 - `preview.html?mobile`: mobile composition.
 - `render.cjs`: sequential Puppeteer frame capture.
-- `assets/`: approved original FRC mark and licensed SUIT font.
+- `assets/`: FRC cube outline logo, original FRC mark, and licensed SUIT font.
 
 ## Final ending
 
