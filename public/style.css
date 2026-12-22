@@ -40,9 +40,9 @@
   font-display: swap;
 }
 @font-face {
-  font-family: 'Noto Sans CJK KR';
-  src: url('./assets/fonts/noto-cjk-kr-500.woff2') format('woff2');
-  font-weight: 500;
+  font-family: 'Gowun Dodum';
+  src: url('./assets/fonts/gowun-dodum-400.woff2') format('woff2');
+  font-weight: 400;
   font-display: swap;
 }
 .brand-wordmark {
@@ -55,7 +55,7 @@
   letter-spacing: -.025em;
 }
 .brand-name-ko {
-  font: 500 12px/1.25 'Noto Sans CJK KR', SUIT, sans-serif;
+  font: 400 12px/1.25 'Gowun Dodum', SUIT, sans-serif;
   letter-spacing: .025em;
 }
 @media (max-width: 650px) {

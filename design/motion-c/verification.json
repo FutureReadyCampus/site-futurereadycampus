@@ -6,9 +6,9 @@
     "duration": 20.0,
     "frameRate": 30,
     "frames": 600,
-    "bytes": 3490584,
+    "bytes": 3488724,
     "fullDecodeExitCode": 0,
-    "firstLastFrameSSIM": 0.995709
+    "firstLastFrameSSIM": 0.995715
   },
   "mobile": {
     "file": "mobile.mp4",
@@ -17,9 +17,9 @@
     "duration": 20.0,
     "frameRate": 30,
     "frames": 600,
-    "bytes": 3062813,
+    "bytes": 3061751,
     "fullDecodeExitCode": 0,
-    "firstLastFrameSSIM": 0.995597
+    "firstLastFrameSSIM": 0.9956
   },
   "visualReviewedSeconds": [
     15
@@ -37,9 +37,9 @@
   "renderersAndEncodersExited": true,
   "browserClosed": true,
   "logo": "frc-cube.png",
-  "verifiedOn": "2026-12-21",
+  "verifiedOn": "2026-12-22",
   "wordmarkFonts": [
     "Fraunces 600",
-    "Noto Sans CJK KR 500"
+    "Gowun Dodum 400"
   ]
 }
