@@ -19,7 +19,7 @@
 
 홈에는 대표 문구·주요 기관 로고·하단 문의 폼을 둡니다. 상단 메뉴는 특강 안내(programs.html), 강사·교육 이력(about.html), 수강 안내(guide.html)의 독립 페이지로 이동합니다. 각 페이지에 해당 내용을 모두 표시하며 추가 상세 페이지를 만들지 않습니다. 상단에 교육 문의 버튼을 두지 않습니다. 첫 화면 소제목은 미정으로 비워 두었습니다. 제목은 마루 부리, 본문은 SUIT를 로컬 웹폰트로 제공합니다. 라이선스·출처는 public/assets/fonts/에 보관합니다.
 
-기존 E2-G 승인 시안은 public/assets/frc-approved.png에 보관합니다. 현재 사이트 로고는 public/assets/frc-cube.png입니다. 주홍·골드·초록과 크림색을 사용합니다. 공동 교육 이력 생성 대상은 public/about.html입니다. 기존 상세 페이지와 홈 해시 주소는 해당 페이지로 연결합니다.
+기존 E2-G 승인 시안은 public/assets/frc-approved.png에 보관합니다. 현재 사이트 로고는 public/assets/frc-wordmark.png입니다. 남색 배경과 투명 배경 원본은 brand-assets/에 보관합니다. 주홍·골드·초록과 크림색을 사용합니다. 공동 교육 이력 생성 대상은 public/about.html입니다. 기존 상세 페이지와 홈 해시 주소는 해당 페이지로 연결합니다.
 
 ## 요청 관리
 
