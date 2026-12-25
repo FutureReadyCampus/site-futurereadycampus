@@ -24,3 +24,13 @@
 ## 요청 관리
 
 [요청 관리 보드 #8](https://github.com/FutureReadyCampus/site-futurereadycampus/issues/8)에서 요청별 완료 조건과 상태를 관리합니다. 코드 변경만으로 완료 처리하지 않고, 배포와 공개 사이트 검증 결과를 확인한 뒤 닫습니다. 시안 검토 대기와 외부 조건 대기는 열린 상태로 유지합니다.
+
+## 관리 보드 대조
+
+아래 명령은 열린 요청과 닫힌 요청을 #8의 작업 목록과 대조한다. 요청 순서는 이슈 번호 순서로 출력하며 보드를 수정하지 않는다.
+
+```sh
+gh issue list --state all --limit 1000 --json number,state,body | node scripts/check-board.mjs
+```
+
+누락 또는 불일치가 있으면 종료 코드 1을 반환한다. 검토자는 해당 이슈의 배포와 공개 검증 근거를 확인한 뒤에만 체크 표시를 바꾼다.
