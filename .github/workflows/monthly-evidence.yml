@@ -1,0 +1,23 @@
+name: Monthly public teaching record check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 1 * *'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare published material with reviewed records
+        run: |
+          set -o pipefail
+          node scripts/monthly-evidence.mjs 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          npm run build:pages
+          git diff --exit-code -- public/about.html public/catalog.json
+      - if: failure()
+        run: echo '검사 실패. 검토 날짜 및 공개 빌드 차이를 확인하세요.' >> "$GITHUB_STEP_SUMMARY"
