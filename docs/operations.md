@@ -43,3 +43,9 @@ Studio Discussion에 검토안을 올릴 때 course-studio 규칙을 따르고 �
 정적 생성: npm run build:pages. 공개 경로는 /site-futurereadycampus/이며 파일 링크는 상대 경로다. Pages 워크플로가 _site/만 업로드한다.
 Cloudflare 도메인·서버 권한은 동료가 보유한다. 동료와 연결할 때는 위 최초 설정을 완료하고 개인정보 안내를 서버 처리에 맞게 확정한 뒤 inquiryMode=server로 전환한다. 현재 이메일 모드에서 API 키는 필요 없다.
 내부 조사 스크립트·월별 수집 워크플로는 비공개 branding 저장소 discussion/wiki/frc-site/ 및 .github/workflows/frc-monthly.yml에 보관한다.
+
+## 공개 자료 점검 예약안
+
+기본 브랜치에 병합한 뒤 Monthly public teaching record check를 수동 실행해 공개 JSON과 강의 이력 페이지가 재생성되는지 확인한다. 매월 1일 09:17 KST 예약 결과도 별도로 확인한다. 워크플로는 읽기 전용이며 변경을 게시하지 않는다.
+
+Actions 요약의 증빙 누락 ID를 비공개 담당자에게 전달한다. 기관·직무·시기와 출처를 두 강사가 검토한 뒤 공개 가능한 문구만 content/catalog.json에 반영하고 reviewedAt을 갱신한다. npm run build:pages로 결과를 비교해 별도 PR을 만든다. 실패한 달은 재실행 링크와 조치 결과를 남긴다. 원자료는 공개 저장소로 가져오지 않는다.
